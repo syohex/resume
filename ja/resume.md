@@ -1,4 +1,4 @@
-# 職務経歴書 2026年 11月
+# 職務経歴書 2026年 12月
 
 ## 基本情報
 
@@ -8,7 +8,7 @@
 
 ## 職務内容詳細
 
-## 2022/12 - 2026/11
+## 2022/12 - 2026/12
 
 - Unityを用いたプラットフォーム開発
   - Unity(C#, C++ for native plugins), アセット管理の改善, 独自キャッシュの実装, ScriptableRenderPipeline
@@ -18,6 +18,7 @@
   - アクセシビリティ対応(設計, native pluginの作成, アプリへの組み込み)
   - HDR対応の検討
 - AI agent環境整備
+- チームの AI改善
 - Nintendo C++ SDKのデバッグ
 
 ## 2022/08 - 2023/04
@@ -27,7 +28,7 @@
 - USB HID(アラーム用信号灯)の Android対応
   - Kotlin
 
-## 2020/12 - 2026/11
+## 2020/12 - 2026/12
 - mBaaS向け Unity SDK, native SDK(iOS, Android)の機能設計, 開発, テスト, テストアプリ作成, QA, 保守, 運用
   - C#(Unity), Objective-C, Java, Kotlin, Swift
   - Java資産の Kotlinへの移行
